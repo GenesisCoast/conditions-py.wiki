@@ -1,6 +1,6 @@
 # Common
 
-## get_value(self)
+## get_value()
 
 Returns the value that is currently being validated.
 
